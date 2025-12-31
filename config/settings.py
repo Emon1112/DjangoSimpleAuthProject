@@ -25,6 +25,8 @@ SECRET_KEY = 'django-insecure--ox#-kt3j55ar7q75ch7phasfq9fq19x!u=r3wwy)wax65zve*
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
+
+
 ALLOWED_HOSTS = []
 
 
@@ -39,6 +41,9 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'Auth',
 ]
+
+LOGIN_REDIRECT_URL = 'welcome'
+LOGOUT_REDIRECT_URL = 'login'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
